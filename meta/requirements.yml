@@ -1,3 +1,7 @@
 ---
+# Installed from git at fixed commits rather than through Ansible Galaxy.
+# v1.3.0
 - name: andrewrothstein.gpg
-  version: v1.3.0
+  src: https://github.com/andrewrothstein/ansible-gpg.git
+  scm: git
+  version: 7b9cf99338b1e69f09cfb1aed5a73960df145fc0
